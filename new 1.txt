@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Oman & UAE Relations – عمان والإمارات</title>
+  <meta name="viewport" content="width=device‑width, initial‑scale=1">
+  <style>
+    body { font-family: Arial, sans‑serif; line‑height: 1.6; margin: 20px; }
+    h1, h2 { color: #2a4d69; }
+    .section { margin‑bottom: 40px; }
+    .bilingual { display: flex; flex‑direction: column; }
+    .bilingual > div { margin‑bottom: 10px; }
+    hr { border: 0; border‑top: 1px solid #ccc; margin: 40px 0; }
+    .voicechat { border: 1px solid #aaa; padding: 10px; background: #f9f9f9; }
+  </style>
+</head>
+<body>
+
+  <h1>Oman & UAE Relations – عمان والإمارات</h1>
+
+  <div class="voicechat">
+    <h2>Voice Chat / دردشة صوتية</h2>
+    <p>Placeholder for voice chat integration. Insert your voice‑chat widget/script here.</p>
+  </div>
+
+  <hr>
+
+  <!-- Section: Location -->
+  <div class="section">
+    <h2>Location – الموقع</h2>
+    <div class="bilingual">
+      <div>
+        <strong>English:</strong>  
+        The Sultanate of Oman is located on the southeast coast of the Arabian Peninsula, bordering the Arabian Sea, the Gulf of Oman and sharing land borders with the United Arab Emirates, Saudi Arabia and Yemen.  
+      </div>
+      <div>
+        <strong>العربية:</strong>  
+        تقع سلطنة عمان في الساحل الجنوب‑شرقي لشبه الجزيرة العربية، تطل على بحر العرب وخليج عُمان وتحدّها من الشمال الإمارات العربية المتحدة، ومن الغرب السعودية واليمن.  
+      </div>
+    </div>
+  </div>
+
+  <!-- Section: Size -->
+  <div class="section">
+    <h2>Size – المساحة</h2>
+    <div class="bilingual">
+      <div>
+        <strong>English:</strong>  
+        Oman covers an area of approximately **309,500 km²**. :contentReference[oaicite:2]{index=2}  
+      </div>
+      <div>
+        <strong>العربية:</strong>  
+        تغطي سلطنة عُمان مساحة تبلغ حوالي **309٬500 كيلومتر مربع**. :contentReference[oaicite:3]{index=3}  
+      </div>
+    </div>
+  </div>
+
+  <!-- Section: Population -->
+  <div class="section">
+    <h2>Population – عدد السكان</h2>
+    <div class="bilingual">
+      <div>
+        <strong>English:</strong>  
+        The estimated population of Oman in 2025 is around **5.29 million**. :contentReference[oaicite:4]{index=4}  
+      </div>
+      <div>
+        <strong>العربية:</strong>  
+        يُقدّر عدد سكان عُمان في عام 2025 بحوالي **5٫29 مليون نسمة**. :contentReference[oaicite:5]{index=5}  
+      </div>
+    </div>
+  </div>
+
+  <!-- Section: Language -->
+  <div class="section">
+    <h2>Language – اللغة</h2>
+    <div class="bilingual">
+      <div>
+        <strong>English:</strong>  
+        The official language is Arabic. English is widely used, particularly in business and education. :contentReference[oaicite:6]{index=6}  
+      </div>
+      <div>
+        <strong>العربية:</strong>  
+        اللغة الرسمية هي العربية. كما تُستخدم الإنجليزية على نطاق واسع، خاصة في الأعمال والتعليم. :contentReference[oaicite:7]{index=7}  
+      </div>
+    </div>
+  </div>
+
+  <!-- Section: Religion & Tolerance -->
+  <div class="section">
+    <h2>Religion & Tolerance – الدين والتسامح</h2>
+    <div class="bilingual">
+      <div>
+        <strong>English:</strong>  
+        Islam is the official religion of Oman. The population is approximately 85.9% Muslim, with Christians, Hindus and others making up several percent. :contentReference[oaicite:8]{index=8}  
+        Oman is known for religious tolerance: non‑Muslim communities live and practise their faith in the country. :contentReference[oaicite:9]{index=9}  
+      </div>
+      <div>
+        <strong>العربية:</strong>  
+        الإسلام هو الدين الرسمي في سلطنة عُمان. ويُقدّر أن حوالي ‎85٫9٪ من السكان مسلمون، بينما يشكّل المسيحيون، الهندوس وغيرهم عدداً من السكان. :contentReference[oaicite:10]{index=10}  
+        تشتهر عمان بالتسامح الديني: إذ تعيش فيها مجتمعات غير مسلمة وتمارس معتقداتها. :contentReference[oaicite:11]{index=11}  
+      </div>
+    </div>
+  </div>
+
+  <!-- Section: Weather / Climate -->
+  <div class="section">
+    <h2>Weather / Climate – الطقس والمناخ</h2>
+    <div class="bilingual">
+      <div>
+        <strong>English:</strong>  
+        Oman’s climate is mostly hot desert. Along the coast, in summer temperatures often exceed 40 °C, while winters are milder (around 20 – 25 °C). :contentReference[oaicite:12]{index=12}  
+      </div>
+      <div>
+        <strong>العربية:</strong>  
+        مناخ عُمان صحراوي إلى حد كبير. على الساحل في الصيف تتجاوز درجات الحرارة غالباً 40 درجة مئوية، أما في الشتاء فتكون أكثر اعتدالاً (حوالي 20‑25 درجة مئوية). :contentReference[oaicite:13]{index=13}  
+      </div>
+    </div>
+  </div>
+
+  <!-- Section: Oman Vision 2040 & Oman‑UAE Relations -->
+  <div class="section">
+    <h2>Oman Vision 2040 & Oman‑UAE Relations – رؤية عُمان 2040 وعلاقات عُمان والإمارات</h2>
+    <div class="bilingual">
+      <div>
+        <strong>English:</strong>  
+        Under the national development framework Oman Vision 2040, Oman is focusing on diversifying its economy, improving infrastructure and strengthening regional ties. :contentReference[oaicite:15]{index=15}  
+        The relationship between Oman and the UAE is described as a “special relationship” based on shared heritage, culture and strategic cooperation. :contentReference[oaicite:16]{index=16}  
+        In 2024 the two countries signed investment partnerships worth around AED 129 billion in multiple sectors including rail and digital infrastructure. :contentReference[oaicite:17]{index=17}  
+      </div>
+      <div>
+        <strong>العربية:</strong>  
+        ضمن إطار التنمية الوطنية ‎رؤية عُمان 2040، تركز السلطنة على تنويع اقتصادها، وتحسين البُنى التحتية، وتعزيز العلاقات الإقليمية. :contentReference[oaicite:18]{index=18}  
+        عدّت العلاقات بين عمان والإمارات بأنها «علاقة خاصة» مبنية على التراث المشترك، الثقافة والتعاون الاستراتيجي. :contentReference[oaicite:19]{index=19}  
+        في عام 2024 وقّع البلدان شراكات استثمارية تقدر بـحوالي 129 مليار درهم في قطاعات متعددة تشمل السكك الحديدية والبنية الرقمية. :contentReference[oaicite:20]{index=20}  
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <footer>
+    <p>© 2025 Your Website – موقعك الإلكتروني</p>
+  </footer>
+
+</body>
+</html>
